@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Padaria e Confeitaria Rio 2019 – Irajá, Rio de Janeiro</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8ee;--surface:#ffffff;--text:#2a1f17;--muted:#6e5f53;--blue:#16356b;--accent:#e8702a;--line:#efe2d0;--wa:#1faa55;--hero1:#16356b;--hero2:#0e2147;--herotext:#fff8ee;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110e;--surface:#1f1915;--text:#f4ebdf;--muted:#b3a496;--blue:#8fb1f0;--accent:#ff8c4a;--line:#33291f;--hero1:#0e2147;--hero2:#080f22;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110e;--surface:#1f1915;--text:#f4ebdf;--muted:#b3a496;--blue:#8fb1f0;--accent:#ff8c4a;--line:#33291f;--hero1:#0e2147;--hero2:#080f22;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif}
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--herotext);padding:64px 0 72px;text-align:center}
+.tag{display:inline-block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.hero h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.1;margin:12px 0}
+.hero h1 span{color:var(--accent)}
+.hero p{max-width:520px;margin:0 auto 28px;opacity:.9}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:1rem}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.ghost{border:1.5px solid rgba(255,248,238,.5);color:var(--herotext)}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;font-size:.9rem}
+.facts span{background:rgba(255,255,255,.1);padding:6px 14px;border-radius:999px}
+section{padding:56px 0}
+h2{font-size:2rem;color:var(--blue);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:1.2rem;margin-bottom:10px;color:var(--accent)}
+.card ul{list-style:none;padding:0}
+.card li{padding:6px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.card li:last-child{border:0}
+.note{margin-top:20px;color:var(--muted);font-size:.9rem}
+.reviews{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.big{font-family:'Playfair Display',serif;font-size:3.5rem;color:var(--accent);line-height:1}
+.stars{color:#f5b301;letter-spacing:2px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.info dt{font-weight:600;color:var(--blue);margin-top:14px}
+.info dd{margin:0}
+a{color:var(--accent)}
+footer{text-align:center;padding:32px 20px 100px;color:var(--muted);font-size:.85rem}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.3);display:flex;gap:8px;align-items:center;z-index:20}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<span class="tag">Irajá · Rio de Janeiro</span>
+<h1>Padaria e Confeitaria <span>Rio 2019</span></h1>
+<p>Pão francês quentinho, pão na chapa, café com leite e um ambiente familiar. Você merece uma pausa.</p>
+<div class="btns">
+<a class="btn wa" href="https://wa.me/5521979225263?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Padaria%20Rio%202019." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+<a class="btn ghost" href="#menu">Ver cardápio</a>
+</div>
+<div class="facts"><span>⭐ 4,4 · 517 avaliações</span><span>Fecha às 21h</span><span>R$ 20–40 por pessoa</span></div>
+</div>
+</header>
+
+<section id="menu">
+<div class="wrap">
+<h2>Cardápio</h2>
+<p class="sub">Alguns dos nossos queridinhos. Para valores atualizados, é só chamar no WhatsApp.</p>
+<div class="grid">
+<div class="card"><h3>Pães</h3><ul>
+<li>Pão com manteiga</li><li>Pão na chapa</li><li>Pão com ovo</li><li>Pão com queijo / presunto</li><li>Misto quente</li><li>Pão com mortadela</li><li>Pão com linguiça (e queijo)</li><li>Pão com peito de peru</li><li>Pão com requeijão</li><li>Misto especial</li><li>Língua de sogra com manteiga</li><li>Pão doce colegial</li></ul></div>
+<div class="card"><h3>Lanches</h3><ul><li>X-tudo</li><li>X-burguer</li><li>X-egg</li><li>Misto de mortadela com queijo</li><li>Misto de peru, minas e ovo</li></ul>
+<h3 style="margin-top:18px">Frutas</h3><ul><li>Banana fatiada</li><li>Meio mamão papaia</li></ul></div>
+<div class="card"><h3>Bebidas</h3><ul>
+<li>Café pequeno e grande</li><li>Cafezinho</li><li>Café coado</li><li>Expresso (com leite)</li><li>Chá</li><li>Chocolate quente</li><li>Cappuccino</li><li>Sucos variados e suco 2 sabores</li></ul></div>
+<div class="card"><h3>Adicionais</h3><ul>
+<li>Na chapa</li><li>Ovo</li><li>Queijo</li><li>Presunto</li><li>Peito de peru</li><li>Baguete de provolone</li><li>Pão integral</li><li>Geleia, requeijão e manteiga</li></ul></div>
+</div>
+<p class="note">Cardápio sujeito a alterações. Peça pelo WhatsApp ou venha nos visitar!</p>
+</div>
+</section>
+
+<section class="reviews">
+<div class="wrap">
+<h2>O que dizem de nós</h2>
+<div class="score">
+<div class="big">4,4</div>
+<div><div class="stars">★★★★☆</div><div>517 avaliações no Google</div></div>
+</div>
+<p class="sub" style="margin-top:16px;max-width:620px">Os clientes elogiam o pão francês, o pão com linguiça, o ótimo café com leite, o atendimento e o ambiente tradicional e familiar.</p>
+</div>
+</section>
+
+<section id="contato">
+<div class="wrap">
+<h2>Venha nos visitar</h2>
+<div class="info">
+<dl>
+<dt>Endereço</dt><dd>Av. Monsenhor Félix, 966 – Irajá<br>Rio de Janeiro – RJ, 21235-112</dd>
+<dt>Telefone</dt><dd><a href="tel:+552124717147">(21) 2471-7147</a></dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/5521979225263" target="_blank" rel="noopener">(21) 97922-5263</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/padariaeconfeitariario2019" target="_blank" rel="noopener">@padariaeconfeitariario2019</a></dd>
+</dl>
+<dl>
+<dt>Como atendemos</dt><dd>Refeição no local · Para viagem · Entrega</dd>
+<dt>Pagamento</dt><dd>Crédito, débito, pagamento por aproximação (NFC) e Pluxee</dd>
+<dt>Facilidades</dt><dd>Estacionamento gratuito na rua · Entrada acessível para cadeirantes</dd>
+<dt>Café da manhã</dt><dd>Servimos café da manhã e visitas rápidas</dd>
+</dl>
+</div>
+<div class="btns" style="justify-content:flex-start;margin-top:28px">
+<a class="btn wa" href="https://wa.me/5521979225263" target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
+<a class="btn" style="background:var(--blue);color:var(--bg)" href="https://www.google.com/maps/search/?api=1&query=Padaria+e+Confeitaria+Rio+2019+Av+Monsenhor+F%C3%A9lix+966+Iraj%C3%A1" target="_blank" rel="noopener">📍 Como chegar</a>
+</div>
+</div>
+</section>
+
+<footer>© Padaria e Confeitaria Rio 2019 · Irajá, Rio de Janeiro</footer>
+<a class="fab" href="https://wa.me/5521979225263?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Padaria%20Rio%202019." target="_blank" rel="noopener">💬 WhatsApp</a>
+</body>
+</html>
